@@ -1,0 +1,95 @@
+[
+  {
+    "id": 0,
+    "source": "EHRSQL-valid",
+    "db": "eicu",
+    "question": {
+      "original": "what is warfarin sodium 2.5 mg po tabs's way of ingesting it?",
+      "semi_template_m1": "what is [m1_0]'s way of ingesting it?",
+      "semi_template_m2": "what is [m2_0]'s way of ingesting it?"
+    },
+    "sql": {
+      "original": "select distinct medication.routeadmin from medication where medication.drugname = 'warfarin sodium 2.5 mg po tabs'",
+      "semi_template_m1": "SELECT DISTINCT medication.routeadmin FROM medication WHERE medication.drugname = '[m1_0]'",
+      "semi_template_m2": "SELECT DISTINCT medication.routeadmin FROM medication WHERE medication.drugname = '[m2_0]'"
+    },
+    "literals": {
+      "m1": [
+        {
+          "column_name": "medication.drugname",
+          "value": "warfarin sodium 2.5 mg po tabs",
+          "original_type": "str"
+        }
+      ],
+      "m2": [
+        {
+          "column_name": "medication.drugname",
+          "value": "warfarin sodium 2.5 mg po tabs",
+          "original_type": "str"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "source": "EHRSQL-valid",
+    "db": "eicu",
+    "question": {
+      "original": "what is the method for ingestion of ns 1,000 ml?",
+      "semi_template_m1": "what is the method for ingestion of [m1_0]?",
+      "semi_template_m2": "what is the method for ingestion of [m2_0]?"
+    },
+    "sql": {
+      "original": "select distinct medication.routeadmin from medication where medication.drugname = 'ns 1,000 ml'",
+      "semi_template_m1": "SELECT DISTINCT medication.routeadmin FROM medication WHERE medication.drugname = '[m1_0]'",
+      "semi_template_m2": "SELECT DISTINCT medication.routeadmin FROM medication WHERE medication.drugname = '[m2_0]'"
+    },
+    "literals": {
+      "m1": [
+        {
+          "column_name": "medication.drugname",
+          "value": "ns 1,000 ml",
+          "original_type": "str"
+        }
+      ],
+      "m2": [
+        {
+          "column_name": "medication.drugname",
+          "value": "ns 1,000 ml",
+          "original_type": "str"
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "source": "EHRSQL-valid",
+    "db": "eicu",
+    "question": {
+      "original": "how is atorvastatin calcium 80 mg po tabs taken?",
+      "semi_template_m1": "how is [m1_0] taken?",
+      "semi_template_m2": "how is [m2_0] taken?"
+    },
+    "sql": {
+      "original": "select distinct medication.routeadmin from medication where medication.drugname = 'atorvastatin calcium 80 mg po tabs'",
+      "semi_template_m1": "SELECT DISTINCT medication.routeadmin FROM medication WHERE medication.drugname = '[m1_0]'",
+      "semi_template_m2": "SELECT DISTINCT medication.routeadmin FROM medication WHERE medication.drugname = '[m2_0]'"
+    },
+    "literals": {
+      "m1": [
+        {
+          "column_name": "medication.drugname",
+          "value": "atorvastatin calcium 80 mg po tabs",
+          "original_type": "str"
+        }
+      ],
+      "m2": [
+        {
+          "column_name": "medication.drugname",
+          "value": "atorvastatin calcium 80 mg po tabs",
+          "original_type": "str"
+        }
+      ]
+    }
+  }
+]

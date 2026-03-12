@@ -1,0 +1,107 @@
+[
+  {
+    "db_id": "eicu",
+    "question": "what is warfarin sodium 2.5 mg po tabs's way of ingesting it?",
+    "template": "what is the intake method of warfarin sodium 2.5 mg po tabs?",
+    "query": "select distinct medication.routeadmin from medication where medication.drugname = 'warfarin sodium 2.5 mg po tabs'",
+    "value": {
+      "drug_name": "warfarin sodium 2.5 mg po tabs"
+    },
+    "q_tag": "what is the intake method of {drug_name}?",
+    "t_tag": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "o_tag": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "tag": "what is the intake method of {drug_name}?",
+    "department": "['nursing']",
+    "importance": "medium",
+    "para_type": "machine",
+    "is_impossible": false,
+    "split": "valid",
+    "id": "e99739f1cdf689b4761876f3"
+  },
+  {
+    "db_id": "eicu",
+    "question": "what is the method for ingestion of ns 1,000 ml?",
+    "template": "what is the intake method of ns 1,000 ml?",
+    "query": "select distinct medication.routeadmin from medication where medication.drugname = 'ns 1,000 ml'",
+    "value": {
+      "drug_name": "ns 1,000 ml"
+    },
+    "q_tag": "what is the intake method of {drug_name}?",
+    "t_tag": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "o_tag": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "tag": "what is the intake method of {drug_name}?",
+    "department": "['nursing']",
+    "importance": "medium",
+    "para_type": "machine",
+    "is_impossible": false,
+    "split": "valid",
+    "id": "b7d73722adc2200e5aa8bec4"
+  },
+  {
+    "db_id": "eicu",
+    "question": "how is atorvastatin calcium 80 mg po tabs taken?",
+    "template": "what is the intake method of atorvastatin calcium 80 mg po tabs?",
+    "query": "select distinct medication.routeadmin from medication where medication.drugname = 'atorvastatin calcium 80 mg po tabs'",
+    "value": {
+      "drug_name": "atorvastatin calcium 80 mg po tabs"
+    },
+    "q_tag": "what is the intake method of {drug_name}?",
+    "t_tag": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "o_tag": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "tag": "what is the intake method of {drug_name}?",
+    "department": "['nursing']",
+    "importance": "medium",
+    "para_type": "human",
+    "is_impossible": false,
+    "split": "valid",
+    "id": "78f03cb7fce61762ad5027ba"
+  }
+]

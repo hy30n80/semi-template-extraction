@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1312,
+    "source": "BIRD-dev",
+    "db": "student_club",
+    "question": {
+      "original": "What's Angela Sanders's major?",
+      "semi_template_m1": "",
+      "semi_template_m2": "What's [m2_0] [m2_1]'s major?"
+    },
+    "sql": {
+      "original": "SELECT T2.major_name FROM member AS T1 INNER JOIN major AS T2 ON T1.link_to_major = T2.major_id WHERE T1.first_name = 'Angela' AND T1.last_name = 'Sanders'",
+      "semi_template_m1": "",
+      "semi_template_m2": "SELECT T2.major_name FROM member AS T1 INNER JOIN major AS T2 ON T1.link_to_major = T2.major_id WHERE T1.first_name = '[m2_0]' AND T1.last_name = '[m2_1]'"
+    },
+    "evidence": {
+      "original": "Angela Sanders is the full name; full name refers to first_name, last_name; major refers to major_name.",
+      "semi_template_m1": "",
+      "semi_template_m2": "[m2_0] [m2_1] is the full name; full name refers to first_name, last_name; major refers to major_name."
+    },
+    "literals": {
+      "m1": [],
+      "m2": [
+        {
+          "column_name": "member.first_name",
+          "value": "Angela",
+          "original_type": "str"
+        },
+        {
+          "column_name": "member.last_name",
+          "value": "Sanders",
+          "original_type": "str"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1313,
+    "source": "BIRD-dev",
+    "db": "student_club",
+    "question": {
+      "original": "How many students in the Student_Club are from the College of Engineering?",
+      "semi_template_m1": "",
+      "semi_template_m2": "How many students in the Student_Club are from the [m2_0]?"
+    },
+    "sql": {
+      "original": "SELECT COUNT(T1.member_id) FROM member AS T1 INNER JOIN major AS T2 ON T1.link_to_major = T2.major_id WHERE T2.college = 'College of Engineering'",
+      "semi_template_m1": "",
+      "semi_template_m2": "SELECT COUNT(T1.member_id) FROM member AS T1 INNER JOIN major AS T2 ON T1.link_to_major = T2.major_id WHERE T2.college = '[m2_0]'"
+    },
+    "evidence": {
+      "original": "",
+      "semi_template_m1": "",
+      "semi_template_m2": ""
+    },
+    "literals": {
+      "m1": [],
+      "m2": [
+        {
+          "column_name": "major.college",
+          "value": "College of Engineering",
+          "original_type": "str"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1314,
+    "source": "BIRD-dev",
+    "db": "student_club",
+    "question": {
+      "original": "Please list the full names of the students in the Student_Club that come from the Art and Design Department.",
+      "semi_template_m1": "",
+      "semi_template_m2": "Please list the full names of the students in the Student_Club that come from the [m2_0]."
+    },
+    "sql": {
+      "original": "SELECT T1.first_name, T1.last_name FROM member AS T1 INNER JOIN major AS T2 ON T1.link_to_major = T2.major_id WHERE T2.department = 'Art and Design Department'",
+      "semi_template_m1": "",
+      "semi_template_m2": "SELECT T1.first_name, T1.last_name FROM member AS T1 INNER JOIN major AS T2 ON T1.link_to_major = T2.major_id WHERE T2.department = '[m2_0]'"
+    },
+    "evidence": {
+      "original": "full name refers to first_name, last_name;",
+      "semi_template_m1": "",
+      "semi_template_m2": "full name refers to first_name, last_name;"
+    },
+    "literals": {
+      "m1": [],
+      "m2": [
+        {
+          "column_name": "major.department",
+          "value": "Art and Design Department",
+          "original_type": "str"
+        }
+      ]
+    }
+  }
+]

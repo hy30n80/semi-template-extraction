@@ -1,0 +1,77 @@
+[
+  {
+    "id": 0,
+    "source": "ScienceBenchmark-dev",
+    "db": "cordis_temporary",
+    "question": {
+      "original": "Find the total cost of the project Theseus",
+      "semi_template_m1": "",
+      "semi_template_m2": "Find the total cost of the project [m2_0]"
+    },
+    "sql": {
+      "original": "SELECT T1.total_cost FROM projects AS T1 WHERE T1.title = 'Theseus'",
+      "semi_template_m1": "",
+      "semi_template_m2": "SELECT T1.total_cost FROM projects AS T1 WHERE T1.title = '[m2_0]'"
+    },
+    "literals": {
+      "m1": [],
+      "m2": [
+        {
+          "column_name": "projects.title",
+          "value": "Theseus",
+          "original_type": "str"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "source": "ScienceBenchmark-dev",
+    "db": "cordis_temporary",
+    "question": {
+      "original": "Show total cost of project with title Theseus",
+      "semi_template_m1": "",
+      "semi_template_m2": "Show total cost of project with title [m2_0]"
+    },
+    "sql": {
+      "original": "SELECT T1.total_cost FROM projects AS T1 WHERE T1.title = 'Theseus'",
+      "semi_template_m1": "",
+      "semi_template_m2": "SELECT T1.total_cost FROM projects AS T1 WHERE T1.title = '[m2_0]'"
+    },
+    "literals": {
+      "m1": [],
+      "m2": [
+        {
+          "column_name": "projects.title",
+          "value": "Theseus",
+          "original_type": "str"
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "source": "ScienceBenchmark-dev",
+    "db": "cordis_temporary",
+    "question": {
+      "original": "Show me the acronyms of projects that started in 2018",
+      "semi_template_m1": "",
+      "semi_template_m2": "Show me the acronyms of projects that started in [m2_0]"
+    },
+    "sql": {
+      "original": "SELECT acronym FROM projects WHERE start_year = 2018",
+      "semi_template_m1": "",
+      "semi_template_m2": "SELECT acronym FROM projects WHERE start_year = [m2_0]"
+    },
+    "literals": {
+      "m1": [],
+      "m2": [
+        {
+          "column_name": "projects.start_year",
+          "value": "2018",
+          "original_type": "int"
+        }
+      ]
+    }
+  }
+]

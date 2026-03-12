@@ -1,0 +1,2598 @@
+[
+  {
+    "all_values_found": true,
+    "col_set": [
+      "*",
+      "code",
+      "description",
+      "unics id",
+      "country name",
+      "country code2",
+      "country code3",
+      "geocode country code",
+      "ec framework program name",
+      "part of",
+      "geocode regions",
+      "geocode level",
+      "nuts version",
+      "title",
+      "country id",
+      "institutions name",
+      "geocode regions 3",
+      "db pedia url",
+      "wikidata url",
+      "grid id",
+      "acronym",
+      "short name",
+      "website",
+      "full name",
+      "rcn",
+      "parent",
+      "project",
+      "panel",
+      "pic number",
+      "member name",
+      "activity type",
+      "country",
+      "street",
+      "city",
+      "postal code",
+      "ec contribution",
+      "institution id",
+      "member role",
+      "member short name",
+      "department name",
+      "vat number",
+      "latitude",
+      "longitude",
+      "programme",
+      "subject area",
+      "topic",
+      "ec call",
+      "ec fund scheme",
+      "cordis ref",
+      "ec ref",
+      "start date",
+      "end date",
+      "start year",
+      "end year",
+      "homepage",
+      "total cost",
+      "ec max contribution",
+      "framework program",
+      "objective",
+      "principal investigator"
+    ],
+    "col_table": [
+      -1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      8,
+      8,
+      9,
+      9,
+      9,
+      9,
+      9,
+      10,
+      10,
+      11,
+      11,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      13,
+      13,
+      14,
+      14,
+      15,
+      15,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      17,
+      17,
+      17,
+      18,
+      18,
+      18
+    ],
+    "column_matches": [
+      {
+        "column_joined": "['*']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['code']",
+        "full_column_match": false,
+        "full_value_match": true,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['description']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['unics', 'id']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country', 'code2']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country', 'code3']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['geocode', 'country', 'code']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'framework', 'program', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['part', 'of']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 1,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['geocode', 'region']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['geocode', 'level']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['nut', 'version']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['title']",
+        "full_column_match": false,
+        "full_value_match": true,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country', 'id']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['institution', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['geocode', 'region', '3']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['db', 'pedia', 'url']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['wikidata', 'url']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['grid', 'id']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['acronym']",
+        "full_column_match": false,
+        "full_value_match": true,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['short', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['website']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['full', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['rcn']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['parent']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['project']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 1,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['panel']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['pic', 'number']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['member', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['activity', 'type']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['street']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['city']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['postal', 'code']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'contribution']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['institution', 'id']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['member', 'role']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['member', 'short', 'name']",
+        "full_column_match": false,
+        "full_value_match": true,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['department', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['vat', 'number']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['latitude']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['longitude']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['programme']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['subject', 'area']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['topic']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'call']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'fund', 'scheme']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['cordis', 'ref']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'ref']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['start', 'date']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['end', 'date']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['start', 'year']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['end', 'year']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['homepage']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['total', 'cost']",
+        "full_column_match": true,
+        "full_value_match": false,
+        "partial_column_match": 2,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'max', 'contribution']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['framework', 'program']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['objective']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['principal', 'investigator']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      }
+    ],
+    "db_id": "cordis_temporary",
+    "keys": {
+      "11": 12,
+      "12": 12,
+      "23": 14,
+      "14": 14,
+      "21": 3,
+      "3": 3,
+      "36": 32,
+      "32": 32,
+      "37": 37,
+      "66": 66,
+      "38": 9,
+      "9": 9,
+      "42": 66,
+      "53": 39,
+      "39": 39,
+      "52": 20,
+      "20": 20,
+      "54": 14,
+      "46": 1,
+      "1": 1,
+      "60": 60,
+      "61": 32,
+      "63": 83,
+      "83": 83,
+      "62": 62,
+      "65": 86,
+      "86": 86,
+      "64": 64,
+      "82": 30,
+      "30": 30,
+      "80": 8,
+      "8": 8,
+      "70": 18,
+      "18": 18,
+      "41": 41
+    },
+    "names": [
+      "*",
+      "code",
+      "description",
+      "unics id",
+      "country name",
+      "country code2",
+      "country code3",
+      "geocode country code",
+      "ec framework program name",
+      "code",
+      "description",
+      "part of",
+      "code",
+      "description",
+      "geocode regions",
+      "description",
+      "geocode level",
+      "nuts version",
+      "code",
+      "title",
+      "unics id",
+      "country id",
+      "institutions name",
+      "geocode regions 3",
+      "db pedia url",
+      "wikidata url",
+      "grid id",
+      "acronym",
+      "short name",
+      "website",
+      "unics id",
+      "full name",
+      "code",
+      "rcn",
+      "title",
+      "short name",
+      "parent",
+      "project",
+      "panel",
+      "code",
+      "description",
+      "unics id",
+      "project",
+      "pic number",
+      "rcn",
+      "member name",
+      "activity type",
+      "country",
+      "street",
+      "city",
+      "postal code",
+      "ec contribution",
+      "institution id",
+      "member role",
+      "geocode regions 3",
+      "member short name",
+      "department name",
+      "vat number",
+      "latitude",
+      "longitude",
+      "project",
+      "programme",
+      "project",
+      "subject area",
+      "project",
+      "topic",
+      "unics id",
+      "acronym",
+      "title",
+      "ec call",
+      "ec fund scheme",
+      "cordis ref",
+      "ec ref",
+      "start date",
+      "end date",
+      "start year",
+      "end year",
+      "homepage",
+      "total cost",
+      "ec max contribution",
+      "framework program",
+      "objective",
+      "principal investigator",
+      "code",
+      "title",
+      "description",
+      "code",
+      "rcn",
+      "title"
+    ],
+    "query": "SELECT T1.total_cost FROM projects AS T1 WHERE T1.title = 'Theseus'",
+    "query_toks": [
+      "select",
+      "t1.total_cost",
+      "from",
+      "projects",
+      "as",
+      "t1",
+      "where",
+      "t1.title",
+      "=",
+      "\"Theseus\""
+    ],
+    "question": "Find the total cost of the project Theseus",
+    "question_arg": [
+      [
+        "find"
+      ],
+      [
+        "the"
+      ],
+      [
+        "total",
+        "cost"
+      ],
+      [
+        "of"
+      ],
+      [
+        "the"
+      ],
+      [
+        "project"
+      ],
+      [
+        "theseus"
+      ]
+    ],
+    "question_arg_type": [
+      [
+        "NONE"
+      ],
+      [
+        "NONE"
+      ],
+      [
+        "col"
+      ],
+      [
+        "NONE"
+      ],
+      [
+        "NONE"
+      ],
+      [
+        "table"
+      ],
+      [
+        "NONE"
+      ]
+    ],
+    "question_toks": [
+      "Find",
+      "the",
+      "total",
+      "cost",
+      "of",
+      "the",
+      "project",
+      "Theseus"
+    ],
+    "sql": {
+      "except": null,
+      "from": {
+        "conds": [],
+        "table_units": [
+          [
+            "table_unit",
+            16
+          ]
+        ]
+      },
+      "groupBy": [],
+      "having": [],
+      "intersect": null,
+      "limit": null,
+      "orderBy": [],
+      "select": [
+        false,
+        [
+          [
+            0,
+            [
+              0,
+              [
+                0,
+                78,
+                false
+              ],
+              null
+            ]
+          ]
+        ]
+      ],
+      "union": null,
+      "where": [
+        [
+          false,
+          2,
+          [
+            0,
+            [
+              0,
+              68,
+              false
+            ],
+            null
+          ],
+          "\"Theseus\"",
+          null
+        ]
+      ]
+    },
+    "table_names": [
+      "activity types",
+      "countries",
+      "ec framework programs",
+      "erc panels",
+      "erc research domains",
+      "eu territorial units",
+      "funding schemes",
+      "institutions",
+      "people",
+      "programmes",
+      "project erc panels",
+      "project member roles",
+      "project members",
+      "project programmes",
+      "project subject areas",
+      "project topics",
+      "projects",
+      "subject areas",
+      "topics"
+    ],
+    "values": [
+      "Project",
+      "COST",
+      "THESEUS",
+      "Theseus",
+      "Project O"
+    ],
+    "rule_label": "Root1(3) Root(3) Sel(0) N(0) A(0) Op(0) C(55) T(16) C(55) T(16) Filter(2) A(0) Op(0) C(13) T(16) C(13) T(16) V(3)"
+  },
+  {
+    "all_values_found": true,
+    "col_set": [
+      "*",
+      "code",
+      "description",
+      "unics id",
+      "country name",
+      "country code2",
+      "country code3",
+      "geocode country code",
+      "ec framework program name",
+      "part of",
+      "geocode regions",
+      "geocode level",
+      "nuts version",
+      "title",
+      "country id",
+      "institutions name",
+      "geocode regions 3",
+      "db pedia url",
+      "wikidata url",
+      "grid id",
+      "acronym",
+      "short name",
+      "website",
+      "full name",
+      "rcn",
+      "parent",
+      "project",
+      "panel",
+      "pic number",
+      "member name",
+      "activity type",
+      "country",
+      "street",
+      "city",
+      "postal code",
+      "ec contribution",
+      "institution id",
+      "member role",
+      "member short name",
+      "department name",
+      "vat number",
+      "latitude",
+      "longitude",
+      "programme",
+      "subject area",
+      "topic",
+      "ec call",
+      "ec fund scheme",
+      "cordis ref",
+      "ec ref",
+      "start date",
+      "end date",
+      "start year",
+      "end year",
+      "homepage",
+      "total cost",
+      "ec max contribution",
+      "framework program",
+      "objective",
+      "principal investigator"
+    ],
+    "col_table": [
+      -1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      8,
+      8,
+      9,
+      9,
+      9,
+      9,
+      9,
+      10,
+      10,
+      11,
+      11,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      13,
+      13,
+      14,
+      14,
+      15,
+      15,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      17,
+      17,
+      17,
+      18,
+      18,
+      18
+    ],
+    "column_matches": [
+      {
+        "column_joined": "['*']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['code']",
+        "full_column_match": false,
+        "full_value_match": true,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['description']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['unics', 'id']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country', 'code2']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country', 'code3']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['geocode', 'country', 'code']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'framework', 'program', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['part', 'of']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 1,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['geocode', 'region']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['geocode', 'level']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['nut', 'version']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['title']",
+        "full_column_match": true,
+        "full_value_match": true,
+        "partial_column_match": 1,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country', 'id']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['institution', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['geocode', 'region', '3']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['db', 'pedia', 'url']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['wikidata', 'url']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['grid', 'id']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['acronym']",
+        "full_column_match": false,
+        "full_value_match": true,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['short', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['website']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['full', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['rcn']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['parent']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['project']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 1,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['panel']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['pic', 'number']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['member', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['activity', 'type']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['street']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['city']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['postal', 'code']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'contribution']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['institution', 'id']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['member', 'role']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['member', 'short', 'name']",
+        "full_column_match": false,
+        "full_value_match": true,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['department', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['vat', 'number']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['latitude']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['longitude']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['programme']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['subject', 'area']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['topic']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'call']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'fund', 'scheme']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['cordis', 'ref']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'ref']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['start', 'date']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['end', 'date']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['start', 'year']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['end', 'year']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['homepage']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['total', 'cost']",
+        "full_column_match": true,
+        "full_value_match": false,
+        "partial_column_match": 2,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'max', 'contribution']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['framework', 'program']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['objective']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['principal', 'investigator']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      }
+    ],
+    "db_id": "cordis_temporary",
+    "keys": {
+      "11": 12,
+      "12": 12,
+      "23": 14,
+      "14": 14,
+      "21": 3,
+      "3": 3,
+      "36": 32,
+      "32": 32,
+      "37": 37,
+      "66": 66,
+      "38": 9,
+      "9": 9,
+      "42": 66,
+      "53": 39,
+      "39": 39,
+      "52": 20,
+      "20": 20,
+      "54": 14,
+      "46": 1,
+      "1": 1,
+      "60": 60,
+      "61": 32,
+      "63": 83,
+      "83": 83,
+      "62": 62,
+      "65": 86,
+      "86": 86,
+      "64": 64,
+      "82": 30,
+      "30": 30,
+      "80": 8,
+      "8": 8,
+      "70": 18,
+      "18": 18,
+      "41": 41
+    },
+    "names": [
+      "*",
+      "code",
+      "description",
+      "unics id",
+      "country name",
+      "country code2",
+      "country code3",
+      "geocode country code",
+      "ec framework program name",
+      "code",
+      "description",
+      "part of",
+      "code",
+      "description",
+      "geocode regions",
+      "description",
+      "geocode level",
+      "nuts version",
+      "code",
+      "title",
+      "unics id",
+      "country id",
+      "institutions name",
+      "geocode regions 3",
+      "db pedia url",
+      "wikidata url",
+      "grid id",
+      "acronym",
+      "short name",
+      "website",
+      "unics id",
+      "full name",
+      "code",
+      "rcn",
+      "title",
+      "short name",
+      "parent",
+      "project",
+      "panel",
+      "code",
+      "description",
+      "unics id",
+      "project",
+      "pic number",
+      "rcn",
+      "member name",
+      "activity type",
+      "country",
+      "street",
+      "city",
+      "postal code",
+      "ec contribution",
+      "institution id",
+      "member role",
+      "geocode regions 3",
+      "member short name",
+      "department name",
+      "vat number",
+      "latitude",
+      "longitude",
+      "project",
+      "programme",
+      "project",
+      "subject area",
+      "project",
+      "topic",
+      "unics id",
+      "acronym",
+      "title",
+      "ec call",
+      "ec fund scheme",
+      "cordis ref",
+      "ec ref",
+      "start date",
+      "end date",
+      "start year",
+      "end year",
+      "homepage",
+      "total cost",
+      "ec max contribution",
+      "framework program",
+      "objective",
+      "principal investigator",
+      "code",
+      "title",
+      "description",
+      "code",
+      "rcn",
+      "title"
+    ],
+    "query": "SELECT T1.total_cost FROM projects AS T1 WHERE T1.title = 'Theseus'",
+    "query_toks": [
+      "select",
+      "t1.total_cost",
+      "from",
+      "projects",
+      "as",
+      "t1",
+      "where",
+      "t1.title",
+      "=",
+      "\"Theseus\""
+    ],
+    "question": "Show total cost of project with title Theseus",
+    "question_arg": [
+      [
+        "show"
+      ],
+      [
+        "total",
+        "cost"
+      ],
+      [
+        "of"
+      ],
+      [
+        "project"
+      ],
+      [
+        "with"
+      ],
+      [
+        "title"
+      ],
+      [
+        "theseus"
+      ]
+    ],
+    "question_arg_type": [
+      [
+        "NONE"
+      ],
+      [
+        "col"
+      ],
+      [
+        "NONE"
+      ],
+      [
+        "table"
+      ],
+      [
+        "NONE"
+      ],
+      [
+        "col"
+      ],
+      [
+        "NONE"
+      ]
+    ],
+    "question_toks": [
+      "Show",
+      "total",
+      "cost",
+      "of",
+      "project",
+      "with",
+      "title",
+      "Theseus"
+    ],
+    "sql": {
+      "except": null,
+      "from": {
+        "conds": [],
+        "table_units": [
+          [
+            "table_unit",
+            16
+          ]
+        ]
+      },
+      "groupBy": [],
+      "having": [],
+      "intersect": null,
+      "limit": null,
+      "orderBy": [],
+      "select": [
+        false,
+        [
+          [
+            0,
+            [
+              0,
+              [
+                0,
+                78,
+                false
+              ],
+              null
+            ]
+          ]
+        ]
+      ],
+      "union": null,
+      "where": [
+        [
+          false,
+          2,
+          [
+            0,
+            [
+              0,
+              68,
+              false
+            ],
+            null
+          ],
+          "\"Theseus\"",
+          null
+        ]
+      ]
+    },
+    "table_names": [
+      "activity types",
+      "countries",
+      "ec framework programs",
+      "erc panels",
+      "erc research domains",
+      "eu territorial units",
+      "funding schemes",
+      "institutions",
+      "people",
+      "programmes",
+      "project erc panels",
+      "project member roles",
+      "project members",
+      "project programmes",
+      "project subject areas",
+      "project topics",
+      "projects",
+      "subject areas",
+      "topics"
+    ],
+    "values": [
+      "Theseus",
+      "COST",
+      "THESEUS",
+      "Project",
+      "Project O"
+    ],
+    "rule_label": "Root1(3) Root(3) Sel(0) N(0) A(0) Op(0) C(55) T(16) C(55) T(16) Filter(2) A(0) Op(0) C(13) T(16) C(13) T(16) V(0)"
+  },
+  {
+    "all_values_found": true,
+    "col_set": [
+      "*",
+      "code",
+      "description",
+      "unics id",
+      "country name",
+      "country code2",
+      "country code3",
+      "geocode country code",
+      "ec framework program name",
+      "part of",
+      "geocode regions",
+      "geocode level",
+      "nuts version",
+      "title",
+      "country id",
+      "institutions name",
+      "geocode regions 3",
+      "db pedia url",
+      "wikidata url",
+      "grid id",
+      "acronym",
+      "short name",
+      "website",
+      "full name",
+      "rcn",
+      "parent",
+      "project",
+      "panel",
+      "pic number",
+      "member name",
+      "activity type",
+      "country",
+      "street",
+      "city",
+      "postal code",
+      "ec contribution",
+      "institution id",
+      "member role",
+      "member short name",
+      "department name",
+      "vat number",
+      "latitude",
+      "longitude",
+      "programme",
+      "subject area",
+      "topic",
+      "ec call",
+      "ec fund scheme",
+      "cordis ref",
+      "ec ref",
+      "start date",
+      "end date",
+      "start year",
+      "end year",
+      "homepage",
+      "total cost",
+      "ec max contribution",
+      "framework program",
+      "objective",
+      "principal investigator"
+    ],
+    "col_table": [
+      -1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      8,
+      8,
+      9,
+      9,
+      9,
+      9,
+      9,
+      10,
+      10,
+      11,
+      11,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      13,
+      13,
+      14,
+      14,
+      15,
+      15,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      17,
+      17,
+      17,
+      18,
+      18,
+      18
+    ],
+    "column_matches": [
+      {
+        "column_joined": "['*']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['code']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['description']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['unics', 'id']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country', 'code2']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country', 'code3']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['geocode', 'country', 'code']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'framework', 'program', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['part', 'of']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 1,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['geocode', 'region']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['geocode', 'level']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['nut', 'version']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['title']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country', 'id']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['institution', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['geocode', 'region', '3']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['db', 'pedia', 'url']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['wikidata', 'url']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['grid', 'id']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['acronym']",
+        "full_column_match": true,
+        "full_value_match": false,
+        "partial_column_match": 1,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['short', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['website']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['full', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['rcn']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['parent']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['project']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 1,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['panel']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['pic', 'number']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['member', 'name']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['activity', 'type']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['country']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['street']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['city']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['postal', 'code']",
+        "full_column_match": false,
+        "full_value_match": true,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'contribution']",
+        "full_column_match": false,
+        "full_value_match": true,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['institution', 'id']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['member', 'role']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['member', 'short', 'name']",
+        "full_column_match": false,
+        "full_value_match": true,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['department', 'name']",
+        "full_column_match": false,
+        "full_value_match": true,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['vat', 'number']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['latitude']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['longitude']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['programme']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['subject', 'area']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['topic']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'call']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'fund', 'scheme']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['cordis', 'ref']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'ref']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['start', 'date']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['end', 'date']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['start', 'year']",
+        "full_column_match": false,
+        "full_value_match": true,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['end', 'year']",
+        "full_column_match": false,
+        "full_value_match": true,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['homepage']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['total', 'cost']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['ec', 'max', 'contribution']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['framework', 'program']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['objective']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      },
+      {
+        "column_joined": "['principal', 'investigator']",
+        "full_column_match": false,
+        "full_value_match": false,
+        "partial_column_match": 0,
+        "partial_value_match": 0
+      }
+    ],
+    "db_id": "cordis_temporary",
+    "keys": {
+      "11": 12,
+      "12": 12,
+      "23": 14,
+      "14": 14,
+      "21": 3,
+      "3": 3,
+      "36": 32,
+      "32": 32,
+      "37": 37,
+      "66": 66,
+      "38": 9,
+      "9": 9,
+      "42": 66,
+      "53": 39,
+      "39": 39,
+      "52": 20,
+      "20": 20,
+      "54": 14,
+      "46": 1,
+      "1": 1,
+      "60": 60,
+      "61": 32,
+      "63": 83,
+      "83": 83,
+      "62": 62,
+      "65": 86,
+      "86": 86,
+      "64": 64,
+      "82": 30,
+      "30": 30,
+      "80": 8,
+      "8": 8,
+      "70": 18,
+      "18": 18,
+      "41": 41
+    },
+    "names": [
+      "*",
+      "code",
+      "description",
+      "unics id",
+      "country name",
+      "country code2",
+      "country code3",
+      "geocode country code",
+      "ec framework program name",
+      "code",
+      "description",
+      "part of",
+      "code",
+      "description",
+      "geocode regions",
+      "description",
+      "geocode level",
+      "nuts version",
+      "code",
+      "title",
+      "unics id",
+      "country id",
+      "institutions name",
+      "geocode regions 3",
+      "db pedia url",
+      "wikidata url",
+      "grid id",
+      "acronym",
+      "short name",
+      "website",
+      "unics id",
+      "full name",
+      "code",
+      "rcn",
+      "title",
+      "short name",
+      "parent",
+      "project",
+      "panel",
+      "code",
+      "description",
+      "unics id",
+      "project",
+      "pic number",
+      "rcn",
+      "member name",
+      "activity type",
+      "country",
+      "street",
+      "city",
+      "postal code",
+      "ec contribution",
+      "institution id",
+      "member role",
+      "geocode regions 3",
+      "member short name",
+      "department name",
+      "vat number",
+      "latitude",
+      "longitude",
+      "project",
+      "programme",
+      "project",
+      "subject area",
+      "project",
+      "topic",
+      "unics id",
+      "acronym",
+      "title",
+      "ec call",
+      "ec fund scheme",
+      "cordis ref",
+      "ec ref",
+      "start date",
+      "end date",
+      "start year",
+      "end year",
+      "homepage",
+      "total cost",
+      "ec max contribution",
+      "framework program",
+      "objective",
+      "principal investigator",
+      "code",
+      "title",
+      "description",
+      "code",
+      "rcn",
+      "title"
+    ],
+    "query": "SELECT acronym FROM projects WHERE start_year = 2018",
+    "query_toks": [
+      "select",
+      "acronym",
+      "from",
+      "projects",
+      "where",
+      "start_year",
+      "=",
+      "2018"
+    ],
+    "question": "Show me the acronyms of projects that started in 2018",
+    "question_arg": [
+      [
+        "show"
+      ],
+      [
+        "me"
+      ],
+      [
+        "the"
+      ],
+      [
+        "acronym"
+      ],
+      [
+        "of"
+      ],
+      [
+        "project"
+      ],
+      [
+        "that"
+      ],
+      [
+        "started"
+      ],
+      [
+        "in"
+      ],
+      [
+        "2018"
+      ]
+    ],
+    "question_arg_type": [
+      [
+        "NONE"
+      ],
+      [
+        "NONE"
+      ],
+      [
+        "NONE"
+      ],
+      [
+        "col"
+      ],
+      [
+        "NONE"
+      ],
+      [
+        "table"
+      ],
+      [
+        "NONE"
+      ],
+      [
+        "NONE"
+      ],
+      [
+        "NONE"
+      ],
+      [
+        "NONE"
+      ]
+    ],
+    "question_toks": [
+      "Show",
+      "me",
+      "the",
+      "acronyms",
+      "of",
+      "projects",
+      "that",
+      "started",
+      "in",
+      "2018"
+    ],
+    "sql": {
+      "except": null,
+      "from": {
+        "conds": [],
+        "table_units": [
+          [
+            "table_unit",
+            16
+          ]
+        ]
+      },
+      "groupBy": [],
+      "having": [],
+      "intersect": null,
+      "limit": null,
+      "orderBy": [],
+      "select": [
+        false,
+        [
+          [
+            0,
+            [
+              0,
+              [
+                0,
+                67,
+                false
+              ],
+              null
+            ]
+          ]
+        ]
+      ],
+      "union": null,
+      "where": [
+        [
+          false,
+          2,
+          [
+            0,
+            [
+              0,
+              75,
+              false
+            ],
+            null
+          ],
+          2018,
+          null
+        ]
+      ]
+    },
+    "table_names": [
+      "activity types",
+      "countries",
+      "ec framework programs",
+      "erc panels",
+      "erc research domains",
+      "eu territorial units",
+      "funding schemes",
+      "institutions",
+      "people",
+      "programmes",
+      "project erc panels",
+      "project member roles",
+      "project members",
+      "project programmes",
+      "project subject areas",
+      "project topics",
+      "projects",
+      "subject areas",
+      "topics"
+    ],
+    "values": [
+      2018,
+      "EU Projects",
+      "BT PROJECTS",
+      "Projects",
+      "EU projects",
+      "EU PROJECTS",
+      "2018"
+    ],
+    "rule_label": "Root1(3) Root(3) Sel(0) N(0) A(0) Op(0) C(20) T(16) C(20) T(16) Filter(2) A(0) Op(0) C(52) T(16) C(52) T(16) V(6)"
+  }
+]
