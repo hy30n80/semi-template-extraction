@@ -127,7 +127,7 @@ python semi-template-extraction/src/datasets/validate_and_fix_templates_bird.py
 
 - `EHRSQL_DB_NAMES`: `{"eicu", "mimic_iii"}`
 - `BIRD_DB_NAMES`: `{"california_schools", "card_games", "codebase_community", "debit_card_specializing", "european_football_2", "financial", "formula_1", "student_club", "superhero", "thrombosis_prediction", "toxicology"}`
-- `SCIENCE_DB_PREFIXES`: `("cordis", "oncomx", "sdss", "skyserver")`
+- `SCIENCE_DB_PREFIXES`: `("cordis", "oncomx", "sdss")`
 
 Dialect 매핑:
 
