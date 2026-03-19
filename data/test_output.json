@@ -1,0 +1,283 @@
+[
+  {
+    "sql_semi_template": "SELECT DISTINCT medication.routeadmin FROM medication WHERE medication.drugname = '[m2_0]'",
+    "literals": {
+      "0": "warfarin sodium 2.5 mg po tabs"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT DISTINCT medication.routeadmin FROM medication WHERE medication.drugname = '[m2_0]'",
+    "literals": {
+      "0": "ns 1,000 ml"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT DISTINCT medication.routeadmin FROM medication WHERE medication.drugname = '[m2_0]'",
+    "literals": {
+      "0": "atorvastatin calcium 80 mg po tabs"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT DISTINCT prescriptions.route FROM prescriptions WHERE prescriptions.drug = '[m2_0]'",
+    "literals": {
+      "0": "lidocaine 5% ointment"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT DISTINCT prescriptions.route FROM prescriptions WHERE prescriptions.drug = '[m2_0]'",
+    "literals": {
+      "0": "danazol"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT DISTINCT prescriptions.route FROM prescriptions WHERE prescriptions.drug = '[m2_0]'",
+    "literals": {
+      "0": "naproxen"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT T1.total_cost FROM projects AS T1 WHERE T1.title = '[m2_0]'",
+    "literals": {
+      "0": "Theseus"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT T1.total_cost FROM projects AS T1 WHERE T1.title = '[m2_0]'",
+    "literals": {
+      "0": "Theseus"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT acronym FROM projects WHERE start_year = [m2_0]",
+    "literals": {
+      "0": "2018"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT * FROM disease_mutation WHERE ref_aa = '[m2_0]'",
+    "literals": {
+      "0": "E"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT COUNT(*) FROM biomarker_fda_test WHERE biomarker_fda_test.test_manufacturer = '[m2_0]'",
+    "literals": {
+      "0": "23andMe"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT speciescommonname FROM species WHERE genus = '[m2_0]'",
+    "literals": {
+      "0": "Mus"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT p.objid FROM photoobj AS p JOIN photo_type AS pt ON p.type = pt.value WHERE pt.name = '[m2_0]'",
+    "literals": {
+      "0": "STAR"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT p.objid FROM photoobj AS p JOIN photo_type AS pt ON p.type = pt.value WHERE pt.name = '[m2_0]'",
+    "literals": {
+      "0": "STAR"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT p.objid, p.ra, p.dec FROM photoobj AS p JOIN specobj AS s ON s.bestobjid = p.objid JOIN photo_type AS pt ON p.type = pt.value WHERE pt.name = '[m2_0]'",
+    "literals": {
+      "0": "STAR"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT \"Free Meal Count (K-12)\" / \"Enrollment (K-12)\" FROM frpm WHERE \"County Name\" = '[m2_0]' ORDER BY (CAST(\"Free Meal Count (K-12)\" AS REAL) / \"Enrollment (K-12)\") DESC LIMIT 1",
+    "literals": {
+      "0": "Alameda"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT \"Free Meal Count (Ages 5-17)\" / \"Enrollment (Ages 5-17)\" FROM frpm WHERE \"Educational Option Type\" = 'Continuation School' AND NOT \"Free Meal Count (Ages 5-17)\" / \"Enrollment (Ages 5-17)\" IS NULL ORDER BY \"Free Meal Count (Ages 5-17)\" / \"Enrollment (Ages 5-17)\" ASC LIMIT 3",
+    "literals": {
+      "0": "Continuation School"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT T2.Zip FROM frpm AS T1 INNER JOIN schools AS T2 ON T1.CDSCode = T2.CDSCode WHERE T1.\"District Name\" = '[m2_0]' AND T1.\"Charter School (Y/N)\" = [m2_1]",
+    "literals": {
+      "0": "Fresno County Office of Education",
+      "1": "1"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT id FROM cards WHERE NOT cardKingdomFoilId IS NULL AND NOT cardKingdomId IS NULL",
+    "literals": {}
+  },
+  {
+    "sql_semi_template": "SELECT id FROM cards WHERE borderColor = '[m2_0]' AND (cardKingdomId IS NULL OR cardKingdomId IS NULL)",
+    "literals": {
+      "0": "borderless"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT name FROM cards ORDER BY faceConvertedManaCost LIMIT 1",
+    "literals": {}
+  },
+  {
+    "sql_semi_template": "SELECT DisplayName FROM users WHERE DisplayName IN ('[m2_0]', '[m2_1]') AND Reputation = (SELECT MAX(Reputation) FROM users WHERE DisplayName IN ('[m2_0]', '[m2_1]'))",
+    "literals": {
+      "0": "Harlan",
+      "1": "Jarrod Dixon"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT DisplayName FROM users WHERE STRFTIME('%Y', CreationDate) = '2011'",
+    "literals": {}
+  },
+  {
+    "sql_semi_template": "SELECT COUNT(Id) FROM users WHERE DATE(LastAccessDate) > '2014-09-01'",
+    "literals": {}
+  },
+  {
+    "sql_semi_template": "SELECT COUNT(GasStationID) FROM gasstations WHERE Country = '[m2_0]' AND Segment = '[m2_1]'",
+    "literals": {
+      "0": "CZE",
+      "1": "Premium"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT CAST(SUM(IIF(Currency = '[m2_1]', 1, 0)) AS REAL) / SUM(IIF(Currency = '[m2_0]', 1, 0)) AS ratio FROM customers",
+    "literals": {
+      "0": "CZK",
+      "1": "EUR"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT T1.CustomerID FROM customers AS T1 INNER JOIN yearmonth AS T2 ON T1.CustomerID = T2.CustomerID WHERE T1.Segment = '[m2_0]' AND SUBSTRING(T2.Date, 1, 4) = '2012' GROUP BY T1.CustomerID ORDER BY SUM(T2.Consumption) ASC LIMIT 1",
+    "literals": {
+      "0": "LAM"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT player_api_id FROM Player_Attributes ORDER BY overall_rating DESC LIMIT 1",
+    "literals": {}
+  },
+  {
+    "sql_semi_template": "SELECT player_name FROM Player ORDER BY height DESC LIMIT 1",
+    "literals": {}
+  },
+  {
+    "sql_semi_template": "SELECT preferred_foot FROM Player_Attributes WHERE NOT potential IS NULL ORDER BY potential ASC LIMIT 1",
+    "literals": {}
+  },
+  {
+    "sql_semi_template": "SELECT COUNT(T2.account_id) FROM district AS T1 INNER JOIN account AS T2 ON T1.district_id = T2.district_id WHERE T1.A3 = '[m2_0]' AND T2.frequency = '[m2_1]'",
+    "literals": {
+      "0": "east Bohemia",
+      "1": "POPLATEK PO OBRATU"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT COUNT(T1.account_id) FROM account AS T1 INNER JOIN loan AS T2 ON T1.account_id = T2.account_id INNER JOIN district AS T3 ON T1.district_id = T3.district_id WHERE T3.A3 = '[m2_0]'",
+    "literals": {
+      "0": "Prague"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT DISTINCT IIF(AVG(A13) > AVG(A12), '1996', '1995') FROM district",
+    "literals": {}
+  },
+  {
+    "sql_semi_template": "SELECT T2.driverRef FROM qualifying AS T1 INNER JOIN drivers AS T2 ON T2.driverId = T1.driverId WHERE T1.raceId = [m2_0] ORDER BY T1.q1 DESC LIMIT 5",
+    "literals": {
+      "0": "20"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT T2.surname FROM qualifying AS T1 INNER JOIN drivers AS T2 ON T2.driverId = T1.driverId WHERE T1.raceId = [m2_0] ORDER BY T1.q2 ASC LIMIT 1",
+    "literals": {
+      "0": "19"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT T2.year FROM circuits AS T1 INNER JOIN races AS T2 ON T2.circuitID = T1.circuitId WHERE T1.location = '[m2_0]'",
+    "literals": {
+      "0": "Shanghai"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT T2.major_name FROM member AS T1 INNER JOIN major AS T2 ON T1.link_to_major = T2.major_id WHERE T1.first_name = '[m2_0]' AND T1.last_name = '[m2_1]'",
+    "literals": {
+      "0": "Angela",
+      "1": "Sanders"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT COUNT(T1.member_id) FROM member AS T1 INNER JOIN major AS T2 ON T1.link_to_major = T2.major_id WHERE T2.college = '[m2_0]'",
+    "literals": {
+      "0": "College of Engineering"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT T1.first_name, T1.last_name FROM member AS T1 INNER JOIN major AS T2 ON T1.link_to_major = T2.major_id WHERE T2.department = '[m2_0]'",
+    "literals": {
+      "0": "Art and Design Department"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT T3.power_name FROM superhero AS T1 INNER JOIN hero_power AS T2 ON T1.id = T2.hero_id INNER JOIN superpower AS T3 ON T2.power_id = T3.id WHERE T1.superhero_name = '[m2_0]'",
+    "literals": {
+      "0": "3-D Man"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT COUNT(T1.hero_id) FROM hero_power AS T1 INNER JOIN superpower AS T2 ON T1.power_id = T2.id WHERE T2.power_name = '[m2_0]'",
+    "literals": {
+      "0": "Super Strength"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT COUNT(T1.id) FROM superhero AS T1 INNER JOIN hero_power AS T2 ON T1.id = T2.hero_id INNER JOIN superpower AS T3 ON T2.power_id = T3.id WHERE T3.power_name = '[m2_0]' AND T1.height_cm > [m2_1]",
+    "literals": {
+      "0": "Super Strength",
+      "1": "200"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT CAST(SUM(CASE WHEN Admission = '+' THEN 1 ELSE 0 END) AS REAL) * 100 / SUM(CASE WHEN Admission = '[m2_1]' THEN 1 ELSE 0 END) FROM Patient WHERE SEX = '[m2_0]'",
+    "literals": {
+      "0": "M",
+      "1": "-",
+      "2": "+"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT CAST(SUM(CASE WHEN STRFTIME('%Y', Birthday) > '1930' THEN 1 ELSE 0 END) AS REAL) * 100 / COUNT(*) FROM Patient WHERE SEX = '[m2_0]'",
+    "literals": {
+      "0": "F"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT CAST(SUM(CASE WHEN Admission = '+' THEN 1 ELSE 0 END) AS REAL) * 100 / COUNT(*) FROM Patient WHERE STRFTIME('%Y', Birthday) BETWEEN '1930' AND '1940'",
+    "literals": {
+      "0": "+"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT T.bond_type FROM (SELECT bond_type, COUNT(bond_id) FROM bond GROUP BY bond_type ORDER BY COUNT(bond_id) DESC LIMIT 1) AS T",
+    "literals": {}
+  },
+  {
+    "sql_semi_template": "SELECT COUNT(DISTINCT T1.molecule_id) FROM molecule AS T1 INNER JOIN atom AS T2 ON T1.molecule_id = T2.molecule_id WHERE T2.element = '[m2_0]' AND T1.label = '[m2_1]'",
+    "literals": {
+      "0": "cl",
+      "1": "-"
+    }
+  },
+  {
+    "sql_semi_template": "SELECT AVG(oxygen_count) FROM (SELECT T1.molecule_id, COUNT(T1.element) AS oxygen_count FROM atom AS T1 INNER JOIN bond AS T2 ON T1.molecule_id = T2.molecule_id WHERE T2.bond_type = '[m2_0]' AND T1.element = '[m2_1]' GROUP BY T1.molecule_id) AS oxygen_counts",
+    "literals": {
+      "0": "-",
+      "1": "o"
+    }
+  }
+]

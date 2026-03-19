@@ -30,6 +30,10 @@ data/raw/
     dev.json
 ```
 
+## Legacy Pipeline (Before March 19)
+
+아래 내용은 기존 preprocess/validated 2단계 파이프라인 기준이다.
+
 ## 단계별로 뭐가 생성되는지
 
 ### 1) preprocess 단계 (`data/preprocessed` 생성)
@@ -93,33 +97,76 @@ python semi-template-extraction/src/datasets/validate_and_fix_templates.py
 python semi-template-extraction/src/datasets/validate_and_fix_templates_bird.py
 ```
 
-## 스크립트별 default 값
+## March 19, Update
 
-### `src/datasets/preprocess_ehrsql.py`
-- `--src-path`: `semi-template-extraction/data/raw/EHRSQL`
-- `--dst-path`: `semi-template-extraction/data/preprocessed`
-- `--case-sensitive`: `False`
+아래는 새로 추가된 통합 처리 방식(`unified_template_processor.py`)이다.
+기존 파이프라인과 별도로, 단일 입력 포맷으로 바로 처리할 수 있다.
 
-### `src/datasets/preprocess_sciencebenchmark.py`
-- `--src-path`: `semi-template-extraction/data/raw/ScienceBenchmark`
-- `--dst-path`: `semi-template-extraction/data/preprocessed`
-- `--case-sensitive`: `False`
+벤치마크별 스크립트를 거치지 않고 아래 단일 스크립트로
+`<NLQ, SQL, db_name, schema, evidence(optional)>` 입력을 바로 처리할 수 있다.
 
-### `src/datasets/preprocess_bird.py`
-- `--src-path`: `semi-template-extraction/data/raw/BIRD/dev.json`
-- `--dst-path`: `semi-template-extraction/data/preprocessed`
-- `--split`: `dev` (`dev` 또는 `train`)
-- `--case-sensitive`: `False`
+- 스크립트: `src/datasets/unified_template_processor.py`
+- 출력: `sql_semi_template`, `literals`
+- 내부 동작:
+  - `db_name` 기준으로 benchmark 추론(EHRSQL / ScienceBenchmark / BIRD)
+  - preprocess + validation을 한 번에 수행
+  - BIRD인 경우 `evidence`를 함께 받아 리터럴 추출/검증에 반영
 
-### `src/datasets/validate_and_fix_templates.py`
-- `--input-dir`: `semi-template-extraction/data/preprocessed`
-- `--output-dir`: `semi-template-extraction/data/validated`
-- `--dry-run`: `False`
+### Benchmark Routing Rule (`db_name` 기준)
 
-### `src/datasets/validate_and_fix_templates_bird.py`
-- `--input-dir`: `semi-template-extraction/data/preprocessed`
-- `--output-dir`: `semi-template-extraction/data/validated`
-- `--dry-run`: `False`
+`unified_template_processor.py`는 `db_name` 문자열만 보고 벤치마크를 분기한다.
+분기 우선순위는 아래와 같다.
+
+1. `EHRSQL_DB_NAMES`와 정확히 일치하면 `ehrsql`
+2. `BIRD_DB_NAMES`와 정확히 일치하면 `bird`
+3. `SCIENCE_DB_EXPLICIT_NAMES`와 정확히 일치하면 `sciencebenchmark`
+4. `SCIENCE_DB_PREFIXES` 접두어로 시작하면 `sciencebenchmark`
+5. 위 규칙에 모두 해당하지 않으면 에러(`Unknown db_name`)
+
+현재 상수 값:
+
+- `EHRSQL_DB_NAMES`: `{"eicu", "mimic_iii"}`
+- `BIRD_DB_NAMES`: `{"california_schools", "card_games", "codebase_community", "debit_card_specializing", "european_football_2", "financial", "formula_1", "student_club", "superhero", "thrombosis_prediction", "toxicology"}`
+- `SCIENCE_DB_EXPLICIT_NAMES`: `{"cordis_temporary", "oncomx_v1_0_25_small", "skyserver_dr16_2020_11_30"}`
+- `SCIENCE_DB_PREFIXES`: `("cordis", "oncomx", "sdss")`
+
+Dialect 매핑:
+
+- `ehrsql` -> `sqlite`
+- `sciencebenchmark` -> `postgres`
+- `bird` -> `sqlite`
+
+예시:
+
+```bash
+python semi-template-extraction/src/datasets/unified_template_processor.py \
+  --input-json /path/to/input.json \
+  --output-json /path/to/output.json
+```
+
+입력 JSON 예시(단일 레코드):
+
+```json
+{
+  "NLQ": "What is ...?",
+  "SQL": "SELECT ...",
+  "db_name": "eicu",
+  "schema": null,
+  "evidence": "Optional. BIRD에서 사용"
+}
+```
+
+출력 JSON 예시(단일 레코드):
+
+```json
+{
+  "sql_semi_template": "SELECT ...",
+  "literals": {
+    "0": "value0",
+    "1": "value1"
+  }
+}
+```
 
 ## 추가로 전달할 포인트
 
