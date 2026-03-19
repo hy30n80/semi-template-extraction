@@ -7,12 +7,7 @@ from sqlglot import TokenType, Tokenizer, expressions as exp, parse_one
 
 
 EHRSQL_DB_NAMES = {"eicu", "mimic_iii"}
-SCIENCE_DB_PREFIXES = ("cordis", "oncomx", "sdss")
-SCIENCE_DB_EXPLICIT_NAMES = {
-    "cordis_temporary",
-    "oncomx_v1_0_25_small",
-    "skyserver_dr16_2020_11_30",
-}
+SCIENCE_DB_PREFIXES = ("cordis", "oncomx", "sdss", "skyserver")
 BIRD_DB_NAMES = {
     "california_schools",
     "card_games",
@@ -43,16 +38,12 @@ def detect_benchmark(db_name: str) -> str:
     if lowered in BIRD_DB_NAMES:
         return "bird"
 
-    if lowered in SCIENCE_DB_EXPLICIT_NAMES:
-        return "sciencebenchmark"
-
     if any(lowered == prefix or lowered.startswith(f"{prefix}_") for prefix in SCIENCE_DB_PREFIXES):
         return "sciencebenchmark"
 
     raise ValueError(
         f"Unknown db_name '{db_name}'. "
         f"Supported EHRSQL={sorted(EHRSQL_DB_NAMES)}, "
-        f"Science names={sorted(SCIENCE_DB_EXPLICIT_NAMES)}, "
         f"Science prefixes={SCIENCE_DB_PREFIXES}, "
         f"BIRD={sorted(BIRD_DB_NAMES)}"
     )
@@ -517,7 +508,7 @@ def process_records(records: List[Dict[str, Any]], case_sensitive: bool = False)
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Unified SQL semi-template processor")
-    parser.add_argument("--input-json", required=True, help="Input JSON path (dict or list)")
+    parser.add_argument("--input-json", required=True, help="Input JSON path (object or array)")
     parser.add_argument("--output-json", required=True, help="Output JSON path")
     parser.add_argument(
         "--case-sensitive",

@@ -104,6 +104,7 @@ python semi-template-extraction/src/datasets/validate_and_fix_templates_bird.py
 
 벤치마크별 스크립트를 거치지 않고 아래 단일 스크립트로
 `<NLQ, SQL, db_name, schema, evidence(optional)>` 입력을 바로 처리할 수 있다.
+입력 방식은 JSON 파일 모드(`--input-json`)를 사용한다.
 
 - 스크립트: `src/datasets/unified_template_processor.py`
 - 출력: `sql_semi_template`, `literals`
@@ -119,16 +120,14 @@ python semi-template-extraction/src/datasets/validate_and_fix_templates_bird.py
 
 1. `EHRSQL_DB_NAMES`와 정확히 일치하면 `ehrsql`
 2. `BIRD_DB_NAMES`와 정확히 일치하면 `bird`
-3. `SCIENCE_DB_EXPLICIT_NAMES`와 정확히 일치하면 `sciencebenchmark`
-4. `SCIENCE_DB_PREFIXES` 접두어로 시작하면 `sciencebenchmark`
-5. 위 규칙에 모두 해당하지 않으면 에러(`Unknown db_name`)
+3. `SCIENCE_DB_PREFIXES` 접두어로 시작하면 `sciencebenchmark`
+4. 위 규칙에 모두 해당하지 않으면 에러(`Unknown db_name`)
 
 현재 상수 값:
 
 - `EHRSQL_DB_NAMES`: `{"eicu", "mimic_iii"}`
 - `BIRD_DB_NAMES`: `{"california_schools", "card_games", "codebase_community", "debit_card_specializing", "european_football_2", "financial", "formula_1", "student_club", "superhero", "thrombosis_prediction", "toxicology"}`
-- `SCIENCE_DB_EXPLICIT_NAMES`: `{"cordis_temporary", "oncomx_v1_0_25_small", "skyserver_dr16_2020_11_30"}`
-- `SCIENCE_DB_PREFIXES`: `("cordis", "oncomx", "sdss")`
+- `SCIENCE_DB_PREFIXES`: `("cordis", "oncomx", "sdss", "skyserver")`
 
 Dialect 매핑:
 
@@ -136,7 +135,12 @@ Dialect 매핑:
 - `sciencebenchmark` -> `postgres`
 - `bird` -> `sqlite`
 
-예시:
+입력 방식:
+
+1. JSON 파일 모드: `--input-json` (JSON object 또는 array)
+2. 출력 경로: `--output-json`
+
+예시 (JSON 파일 모드):
 
 ```bash
 python semi-template-extraction/src/datasets/unified_template_processor.py \
@@ -144,15 +148,15 @@ python semi-template-extraction/src/datasets/unified_template_processor.py \
   --output-json /path/to/output.json
 ```
 
-입력 JSON 예시(단일 레코드):
+입력 JSON 예시(단일 레코드, literal 2개):
 
 ```json
 {
-  "NLQ": "What is ...?",
-  "SQL": "SELECT ...",
-  "db_name": "eicu",
-  "schema": null,
-  "evidence": "Optional. BIRD에서 사용"
+  "nlq": "Find rows where bond type is '-' and atom element is 'o'.",
+  "sql": "SELECT bond.bond_type FROM bond JOIN atom ON bond.atom_id = atom.atom_id WHERE bond.bond_type = '-' AND atom.element = 'o'",
+  "evidence": "Bond type '-' and element 'o' are key conditions.",
+  "db_name": "toxicology",
+  "db_schema": null
 }
 ```
 
@@ -160,17 +164,10 @@ python semi-template-extraction/src/datasets/unified_template_processor.py \
 
 ```json
 {
-  "sql_semi_template": "SELECT ...",
+  "sql_semi_template": "SELECT bond.bond_type FROM bond JOIN atom ON bond.atom_id = atom.atom_id WHERE bond.bond_type = '[m2_0]' AND atom.element = '[m2_1]'",
   "literals": {
-    "0": "value0",
-    "1": "value1"
+    "0": "-",
+    "1": "o"
   }
 }
 ```
-
-## 추가로 전달할 포인트
-
-- 현재 추출 자체는 `m1`, `m2` 둘 다 생성되는 구조가 있어.
-- 내가 실제 워크로드 만들 때는 **`m2` 기반 semi-template**을 사용했어.
-- 그래서 이 구조도 raw -> preprocessed -> validated로 한 번 보면,
-  최종적으로 `data/validated`에 내가 워크로드에서 쓴 semi-template 결과가 모인다고 보면 돼.
